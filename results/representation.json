@@ -1,0 +1,38 @@
+{
+  "coordinates": {
+    "vocab_size": 38,
+    "used_prediction_tokens": 36,
+    "mean_steps_per_image": 12.898,
+    "p95_steps_per_image": 25.0,
+    "mean_steps_per_object": 6.0,
+    "marginal_token_entropy_bits": 4.612155800825004,
+    "exact_roundtrip_rate": 1.0,
+    "images_eligible_for_corruption": 785,
+    "images_actually_corrupted": 781,
+    "perturbed_token_f1_at_0.5": 0.788826815642458
+  },
+  "absolute_trace": {
+    "vocab_size": 2755,
+    "used_prediction_tokens": 2712,
+    "mean_steps_per_image": 23.751,
+    "p95_steps_per_image": 59.0,
+    "mean_steps_per_object": 11.473020675743822,
+    "marginal_token_entropy_bits": 9.835446569641128,
+    "exact_roundtrip_rate": 1.0,
+    "images_eligible_for_corruption": 785,
+    "images_actually_corrupted": 554,
+    "perturbed_token_f1_at_0.5": 0.7797546012269939
+  },
+  "relative_trace": {
+    "vocab_size": 2759,
+    "used_prediction_tokens": 1160,
+    "mean_steps_per_image": 23.751,
+    "p95_steps_per_image": 59.0,
+    "mean_steps_per_object": 11.473020675743822,
+    "marginal_token_entropy_bits": 3.467162965537184,
+    "exact_roundtrip_rate": 1.0,
+    "images_eligible_for_corruption": 785,
+    "images_actually_corrupted": 554,
+    "perturbed_token_f1_at_0.5": 0.9511941848390446
+  }
+}
