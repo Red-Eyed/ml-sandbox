@@ -3,6 +3,8 @@
 - Treat language design as an empirical research question. Maintain a clear
   distinction between hypotheses, implementation, representation-only evidence,
   and model-training results.
+- Treat the program, serializer, interpreter and neural model as separate
+  components. Account for actual model calls separately from instruction count.
 - Every dialect needs explicit grammar, a deterministic tokenizer/interpreter,
   domain restrictions, and round-trip/invalid-program tests.
 - Keep model, data and training loop independent of individual language rules
@@ -15,3 +17,4 @@
 - Keep this research self-contained. Do not add private work data, personal
   information, credentials or production project code. Do not publish the repo
   or artifacts without explicit user authorization.
+

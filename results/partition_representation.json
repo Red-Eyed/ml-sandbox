@@ -1,0 +1,194 @@
+{
+  "status": "representation_only_synthetic_not_a_model_benchmark",
+  "config": {
+    "nodes": 10000,
+    "samples": 10,
+    "min_group_size": 2,
+    "max_group_size": 8,
+    "hold_probability": 0.05,
+    "shuffle_window": 16,
+    "seed": 42
+  },
+  "results": [
+    {
+      "order": "grouped_synthetic",
+      "max_run": 1,
+      "mean_actions_per_sample": 10000.0,
+      "p95_actions_per_sample": 10000.0,
+      "nodes_per_action": 1.0,
+      "actions_per_node": 1.0,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "JOIN": 75118,
+        "HOLD": 4894
+      },
+      "join_distance_p95_nodes": 6.0
+    },
+    {
+      "order": "grouped_synthetic",
+      "max_run": 4,
+      "mean_actions_per_sample": 3695.3,
+      "p95_actions_per_sample": 3744.9,
+      "nodes_per_action": 2.706140232186832,
+      "actions_per_node": 0.36953,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "JOIN": 12326,
+        "HOLD": 4639
+      },
+      "join_distance_p95_nodes": 6.0
+    },
+    {
+      "order": "grouped_synthetic",
+      "max_run": 16,
+      "mean_actions_per_sample": 2731.7,
+      "p95_actions_per_sample": 2794.7,
+      "nodes_per_action": 3.6607240912252443,
+      "actions_per_node": 0.27317,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "HOLD": 4639,
+        "JOIN": 2690
+      },
+      "join_distance_p95_nodes": 6.0
+    },
+    {
+      "order": "grouped_synthetic",
+      "max_run": 64,
+      "mean_actions_per_sample": 2731.7,
+      "p95_actions_per_sample": 2794.7,
+      "nodes_per_action": 3.6607240912252443,
+      "actions_per_node": 0.27317,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "HOLD": 4639,
+        "JOIN": 2690
+      },
+      "join_distance_p95_nodes": 6.0
+    },
+    {
+      "order": "locally_shuffled",
+      "max_run": 1,
+      "mean_actions_per_sample": 10000.0,
+      "p95_actions_per_sample": 10000.0,
+      "nodes_per_action": 1.0,
+      "actions_per_node": 1.0,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "HOLD": 4894,
+        "NEW": 19988,
+        "JOIN": 75118
+      },
+      "join_distance_p95_nodes": 23.0
+    },
+    {
+      "order": "locally_shuffled",
+      "max_run": 4,
+      "mean_actions_per_sample": 7699.3,
+      "p95_actions_per_sample": 7744.2,
+      "nodes_per_action": 1.2988193731897706,
+      "actions_per_node": 0.76993,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "HOLD": 4660,
+        "NEW": 19988,
+        "JOIN": 52345
+      },
+      "join_distance_p95_nodes": 24.0
+    },
+    {
+      "order": "locally_shuffled",
+      "max_run": 16,
+      "mean_actions_per_sample": 7672.2,
+      "p95_actions_per_sample": 7723.85,
+      "nodes_per_action": 1.3034071061755428,
+      "actions_per_node": 0.76722,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "HOLD": 4660,
+        "NEW": 19988,
+        "JOIN": 52074
+      },
+      "join_distance_p95_nodes": 24.0
+    },
+    {
+      "order": "locally_shuffled",
+      "max_run": 64,
+      "mean_actions_per_sample": 7672.2,
+      "p95_actions_per_sample": 7723.85,
+      "nodes_per_action": 1.3034071061755428,
+      "actions_per_node": 0.76722,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "HOLD": 4660,
+        "NEW": 19988,
+        "JOIN": 52074
+      },
+      "join_distance_p95_nodes": 24.0
+    },
+    {
+      "order": "globally_shuffled",
+      "max_run": 1,
+      "mean_actions_per_sample": 10000.0,
+      "p95_actions_per_sample": 10000.0,
+      "nodes_per_action": 1.0,
+      "actions_per_node": 1.0,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "HOLD": 4894,
+        "JOIN": 75118
+      },
+      "join_distance_p95_nodes": 8556.0
+    },
+    {
+      "order": "globally_shuffled",
+      "max_run": 4,
+      "mean_actions_per_sample": 9970.9,
+      "p95_actions_per_sample": 9977.55,
+      "nodes_per_action": 1.002918492814089,
+      "actions_per_node": 0.99709,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "HOLD": 4643,
+        "JOIN": 75078
+      },
+      "join_distance_p95_nodes": 8556.0
+    },
+    {
+      "order": "globally_shuffled",
+      "max_run": 16,
+      "mean_actions_per_sample": 9970.9,
+      "p95_actions_per_sample": 9977.55,
+      "nodes_per_action": 1.002918492814089,
+      "actions_per_node": 0.99709,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "HOLD": 4643,
+        "JOIN": 75078
+      },
+      "join_distance_p95_nodes": 8556.0
+    },
+    {
+      "order": "globally_shuffled",
+      "max_run": 64,
+      "mean_actions_per_sample": 9970.9,
+      "p95_actions_per_sample": 9977.55,
+      "nodes_per_action": 1.002918492814089,
+      "actions_per_node": 0.99709,
+      "exact_roundtrip_rate": 1.0,
+      "operation_counts": {
+        "NEW": 19988,
+        "HOLD": 4643,
+        "JOIN": 75078
+      },
+      "join_distance_p95_nodes": 8556.0
+    }
+  ]
+}
